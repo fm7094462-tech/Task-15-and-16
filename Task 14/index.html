@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mobile CRUD</title>
+
+    <link rel="stylesheet" href="styel.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Mobile CRUD</h1>
+
+        <div class="form-box">
+
+            <form id="mobileForm">
+
+                <h2>Mobile Details</h2>
+
+                <label for="nameInput">Mobile Name</label>
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="Enter mobile name"
+                    required
+                >
+
+                <label for="priceInput">Price</label>
+                <input
+                    type="number"
+                    id="priceInput"
+                    placeholder="Enter mobile price"
+                    min="0"
+                    required
+                >
+
+                <div class="buttons">
+
+                    <button type="submit" id="submitBtn">
+                        Create
+                    </button>
+
+                    <button type="button" id="cancelBtn" hidden>
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+        <div class="table-box">
+
+            <h2>Mobile List</h2>
+
+            <div class="table-wrap">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Mobile Name</th>
+                            <th>Price</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tableBody">
+                    </tbody>
+
+                </table>
+
+                <p id="emptyMessage" class="empty-message">
+                    No mobiles yet. Add one using the form above.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>

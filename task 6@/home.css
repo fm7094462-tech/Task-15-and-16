@@ -1,0 +1,669 @@
+/* fonts */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+/* global */
+/* 
+:root {
+   --main-color: rgb(193, 182, 136);
+} */
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: "DM Sans", sans-serif;
+} 
+
+/* NAVBAR */
+
+nav {
+  padding: 15px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav img  {
+   width: 18px;
+}
+
+nav img:hover {
+    cursor: default;
+}
+
+.logo-link {
+    color: black;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.logo-link span {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-icon {
+    display: none;
+}
+
+ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    font-size: 13px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 400;
+}
+
+ul li a:hover {
+    color: #a3a2a2;
+    transition: 0.3s;
+}
+
+.nav-but {
+    padding: 10px 25px;
+    color: white;
+    background-color: black;
+    border: none;
+}
+
+.nav-but:hover {
+    color: black;
+    background-color: #a3a2a2 ;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* hero section */
+
+.contener {
+    display: flex;
+}
+
+.hero-text {
+    color: white;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 45%;
+    padding: 60px 80px;
+    box-sizing: border-box;
+    gap: 25px;
+    letter-spacing: 3px;
+}
+
+.hero-text h1 {
+    max-width: 350px;
+    font-size: 40px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.hero-text p {
+    color: #717070;
+    font-size: 11px;
+    max-width: 370px;
+    line-height: 17px;
+}
+
+.hero-text a {
+    text-decoration: none;
+    color: white;
+   font-size: 11px;
+   margin-top: 23px;
+}
+ 
+.icon-aroow {
+    width: 30px;
+    margin-left: 12px;
+   
+}
+
+
+.hero-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* -----section-2-----*/
+
+.contain {
+    display: flex;
+}
+
+.section-2-text {
+    color:black;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 45%;
+    padding: 60px 80px;
+    box-sizing: border-box;
+    gap: 25px;
+    letter-spacing: 3px;
+}
+
+.section-2-text h1 {
+    max-width: 350px;
+    font-size: 40px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.section-2-text p {
+    color: #010101;
+    font-size: 11px;
+    max-width: 370px;
+    line-height: 17px;
+}
+
+.section-2-text a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+   font-size: 11px;
+   margin-top: 23px;
+}
+ 
+.icon-aroow {
+    width: 30px;
+    margin-left: 12px;
+   
+}
+
+
+.section-2-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ------------ stori section-----------*/
+
+.conta {
+    display: flex;
+}
+
+.stori-text {
+    color:black;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 45%;
+    padding: 60px 80px;
+    box-sizing: border-box;
+    gap: 25px;
+    letter-spacing: 3px;
+}
+
+.stori-text h1 {
+    max-width: 350px;
+    font-size: 40px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.stori-text p {
+    color: #010101;
+    font-size: 11px;
+    max-width: 370px;
+    line-height: 17px;
+}
+
+.stori-text a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+   font-size: 11px;
+   margin-top: 23px;
+}
+ 
+.icon-aroow {
+    width: 30px;
+    margin-left: 12px;
+   
+}
+
+
+.stori-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* object-position: center;
+    display: block; */
+}
+
+/* ------------ cards section-----------*/
+
+.cards-section {
+    display: flex;
+   
+}
+
+
+.cards-section .card {
+    height: 450px;
+    width: calc(100% / 4);
+    object-fit: cover;
+    object-position: center 80%;
+    padding: 40px;
+    color: white;
+    position: relative;
+    transition: 0.3s;
+    bottom: 0;
+}
+
+.cards-section .card:hover {
+    bottom: 30px;
+}
+
+.cards-section .card:hover .bottom-broder {
+    opacity: 1;
+}
+
+.cards-section .card-1 {
+     background-image: url(./img/صوره\ 1.png);
+}
+
+.cards-section .card-2 {
+     background-image: url(./img/صوره\ 2.png);
+}
+
+.cards-section .card-3 {
+     background-image: url(./img/صوره\ 3.png);
+}
+
+.cards-section .card-4 {
+     background-image: url(./img/صوره\ 4.png);
+}
+
+.cards-section .card .bottom-broder {
+    opacity: 0;
+    width: 100%;
+    height: 6px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+   background: linear-gradient(26.57deg, #FFC593 0%, #BC7198 43.29%, #5A77FF 83.33%);
+}
+
+.cards-section .card .layer {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color:rgb(0, 0, 0, 0.3);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.cards-section .card .content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    height: 100%;
+    gap: 20px;
+}
+
+.cards-section .card hr {
+    opacity: 25%;
+}
+
+.cards-section .card .card-footer {
+    display: flex;
+    align-items: center;
+
+}
+
+/* ------------feautures----- */
+
+.features-section {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 100px 80px;
+    text-align: center;
+}
+
+/* .feature {
+    flex: 1;
+} */
+
+.feature img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 30px;
+}
+
+.feature h3 {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.feature p {
+    color: #777;
+    font-size: 11px;
+    line-height: 18px;
+}
+
+
+/* ----------- FOOTER --------------- */
+
+.footer {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 100px;
+}
+
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.footer-logo .logo img {
+    width: 13px;
+}
+
+
+.footer-links {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-left: -50%;
+}
+
+
+.footer-links a {
+   text-decoration: none;
+   color: white;
+   font-size: 12px;
+   letter-spacing: 1px;
+}
+
+.copyright {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    font-size: 12px;
+}
+
+.copyright a {
+    color: white;
+}
+
+.copyright p {
+    color: rgb(156, 156, 156);
+}
+
+
+
+
+
+/* --------------------nav media------------------------ */
+
+/* --------tablet-------- */
+@media (max-width: 768px) {
+    nav ul,
+    .nav-but {
+        display: none;
+    }
+
+    .nav-icon {
+        display: block;
+        width: 25px;
+        height: 25px;
+    }
+}
+
+/* --------mobail-------- */
+@media (max-width: 425px) {
+    nav ul,
+    .nav-but {
+        display: none;
+    }
+
+    .nav-icon {
+        display: block;
+        width: 15px;
+        height: 15px;
+    }
+
+}
+
+/*----------- hero section  media -----------*/
+
+/* --------tablet-------- */
+@media (max-width: 768px) {
+    .hero-text {
+        width: 65%;
+    }
+
+    .hero-img { 
+        width: 35%;
+    }
+
+}
+
+
+/* --------mobail-------- */
+@media (max-width: 430px) {
+   .contener {
+    display: flex;
+    flex-direction: column;
+   }
+
+   .hero-img {
+    order: 1;
+    width: 100%;
+   }
+
+   .hero-img img {
+    width: 100%;
+    display: block;
+   }
+
+   .hero-text{
+    order: 2;
+    width: 100%;
+   }
+}
+
+/*----------- section-2  media -----------*/
+
+/* --------tablet-------- */
+@media (max-width: 768px) {
+    .section-2-text {
+        width: 70%;
+    }
+
+    .section-2-img { 
+        width: 30%;
+        overflow: hidden;
+    }
+
+    .section-2-img img {
+        object-fit: cover;
+        object-position: 20% center;
+    }
+}
+
+
+/* --------mobail-------- */
+@media (max-width: 430px) {
+
+   .contain {
+    display: flex;
+    flex-direction: column;
+   }
+
+   .section-2-img {
+    order: 1;
+    width: 100%;
+   }
+
+   .section-2-img img {
+    width: 100%;
+    display: block;
+   }
+
+   .section-2-text{
+    order: 2;
+    width: 100%;
+   }
+}
+
+
+/*----------- stori section  media -----------*/
+
+/* --------tablet-------- */
+@media (max-width: 768px) {
+    .stori-text {
+        width: 70%;
+    }
+
+    .stori-img { 
+        width: 30%;
+        overflow: hidden;
+    }
+
+    .stori-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 40% center;
+    }
+}
+
+
+/* --------mobail-------- */
+@media (max-width: 430px) {
+
+   .conta {
+    display: flex;
+    flex-direction: column;
+   }
+
+   .stori-img {
+    order: 1;
+    width: 100%;
+   }
+
+   .stori-img img {
+    width: 100%;
+    display: block;
+   }
+
+   .stori-text{
+    order: 2;
+    width: 100%;
+   }
+}
+
+
+/* ------------------4 cards------------ */
+
+/* --------tablet-------- */
+@media (max-width: 768px) {
+   .cards-section {
+    display: flex;
+    flex-wrap: wrap;
+   }
+
+   .cards-section .card {
+    width: 50%;
+    height: 450px;
+    padding: 40px;
+    background-size: cover;
+    background-position: center;
+   }
+}
+
+
+/* --------mobail-------- */
+@media (max-width: 440px) {
+   .cards-section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+   }
+
+   .cards-section .card {
+    width: 100%;
+    height: 450px;
+    padding: 40px;
+    background-size: cover;
+    background-position: center;
+   }
+}
+
+
+ /* <!------------- features section -----------> */
+
+ /* ------tablet and mobail------ */
+
+ @media (max-width: 768px) {
+    .features-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature {
+        width: 100%;
+        max-width: 300px;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+ }
+
+ /* ------------------footer------------------- */
+
+ @media (max-width: 768px) {
+
+    .footer-links  {
+        display: flex;
+        flex-direction: row;
+    }
+
+ }
+
+ /* --------mobail-------- */
+@media (max-width: 440px) {
+    .footer {
+        display: flex;
+        flex-direction:column;
+        align-items: center;
+        gap: 30px;
+    }
+}
